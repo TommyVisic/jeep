@@ -112,14 +112,11 @@
     document.title = `${d.title} — ${d.price}`;
     $('title').textContent = d.title || '';
     $('price').textContent = d.price || '';
-    $('description').textContent = d.description || '';
     $('footer').textContent = d.footer || '';
     if (photos[0]) $('cover').src = photos[0];
     const digits = (d.phone || '').replace(/[^\d+]/g, '');
     $('phone').textContent = d.phone || '';
     $('phone').href = `sms:${digits}`;
-    (d.specs || []).forEach(s => $('specs').appendChild(
-      el('div', { className: 'spec' }, [el('span', { textContent: s.label }), el('strong', { textContent: s.value })])));
     sections.forEach(s => {
       const grid = el('div', { className: 'gallery' });
       (s.photos || []).map(src).forEach(p => {
