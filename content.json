@@ -20,7 +20,15 @@
       ]
     },
     {
-      "heading": "My wife and I have owned this Jeep since 1998.  Here's some older photos"
+      "heading": "My wife and I have owned this Jeep since 1998.  Here's some older photos",
+      "photos": [
+        "photos/img-20250302-153026993-hdr.jpg",
+        "photos/img-20250302-155332476-hdr.jpg",
+        "photos/mvc-001f.jpg",
+        "photos/mvc-016f.jpg",
+        "photos/mvc-034f.jpg",
+        "photos/mvc-164f.jpg"
+      ]
     }
   ],
   "specs": [
