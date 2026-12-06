@@ -30,20 +30,17 @@ content:
               multiple:
                 max: 40
               rename: true
-      - name: specs
-        label: Details
-        type: object
-        list: true
-        fields:
-          - name: label
-            label: Label (e.g. Mileage)
-            type: string
-          - name: value
-            label: Value (e.g. 98,000 mi)
-            type: string
       - name: description
-        label: Description (each line becomes its own line on the page)
+        label: Description paragraph (shown under the price)
         type: text
+      - name: features
+        label: Features (one per row)
+        type: string
+        list: true
+      - name: included
+        label: Also included (one per row)
+        type: string
+        list: true
       - name: phone
         label: Phone number to text
         type: string
