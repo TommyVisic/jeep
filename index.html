@@ -28,12 +28,11 @@
   h2 { font-size: .8rem; letter-spacing: .15em; text-transform: uppercase;
        color: var(--muted); margin-bottom: 16px; }
 
-  /* Specs */
-  .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
-  .spec { background: var(--card); border-radius: var(--radius); padding: 14px 16px; }
-  .spec span { display: block; color: var(--muted); font-size: .8rem; }
-  .spec strong { font-size: 1.1rem; }
-  .notes { margin-top: 20px; color: #d4d4d8; max-width: 70ch; white-space: pre-line; }
+   /* Description + bullet lists */
+  .notes { color: #d4d4d8; max-width: 70ch; white-space: pre-line; margin-bottom: 24px; }
+  .bullets { columns: 280px 3; column-gap: 40px; padding-left: 1.2em; margin-bottom: 24px; }
+  .bullets li { break-inside: avoid; margin-bottom: 4px; }
+  .bullets li::marker { color: var(--accent); }
 
   /* Gallery */
   .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
@@ -73,6 +72,14 @@
 </header>
 
 <main class="wrap">
+  <section id="about">
+    <p class="notes" id="description"></p>
+    <h2 id="features-head">Features</h2>
+    <ul class="bullets" id="features"></ul>
+    <h2 id="included-head">Also included</h2>
+    <ul class="bullets" id="included"></ul>
+  </section>
+  
   <div id="galleries"></div>
 
   <section>
@@ -117,6 +124,17 @@
     const digits = (d.phone || '').replace(/[^\d+]/g, '');
     $('phone').textContent = d.phone || '';
     $('phone').href = `sms:${digits}`;
+    const desc = (d.description || '').trim();
+    $('description').textContent = desc;
+    $('description').hidden = !desc;
+    const fill = (id, items) => {
+      const list = (items || []).map(t => String(t).trim()).filter(Boolean);
+      list.forEach(t => $(id).appendChild(el('li', { textContent: t })));
+      $(id).hidden = $(id + '-head').hidden = !list.length;
+      return list.length;
+    };
+    const n1 = fill('features', d.features), n2 = fill('included', d.included);
+    $('about').hidden = !desc && !n1 && !n2;
     sections.forEach(s => {
       const grid = el('div', { className: 'gallery' });
       (s.photos || []).map(src).forEach(p => {
