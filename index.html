@@ -28,7 +28,7 @@
   h2 { font-size: .8rem; letter-spacing: .15em; text-transform: uppercase;
        color: var(--muted); margin-bottom: 16px; }
 
-   /* Description + bullet lists */
+  /* Description + bullet lists */
   .notes { color: #d4d4d8; max-width: 70ch; white-space: pre-line; margin-bottom: 24px; }
   .bullets { columns: 280px 3; column-gap: 40px; padding-left: 1.2em; margin-bottom: 24px; }
   .bullets li { break-inside: avoid; margin-bottom: 4px; }
@@ -76,7 +76,7 @@
     <p class="notes" id="description"></p>
     <div id="feature-sections"></div>
   </section>
-  
+
   <div id="galleries"></div>
 
   <section>
@@ -124,7 +124,7 @@
     const desc = (d.description || '').trim();
     $('description').textContent = desc;
     $('description').hidden = !desc;
-     // Bullet sections; falls back to the older "features"/"included" lists
+    // Bullet sections; falls back to the older "features"/"included" lists
     const fsecs = (d.feature_sections && d.feature_sections.length) ? d.feature_sections
                 : [{ heading: 'Features', items: d.features }, { heading: 'Also included', items: d.included }];
     let nItems = 0;
@@ -137,10 +137,6 @@
         el('ul', { className: 'bullets' }, items.map(t => el('li', { textContent: t }))));
     });
     $('about').hidden = !desc && !nItems;
-      return list.length;
-    };
-    const n1 = fill('features', d.features), n2 = fill('included', d.included);
-    $('about').hidden = !desc && !n1 && !n2;
     sections.forEach(s => {
       const grid = el('div', { className: 'gallery' });
       (s.photos || []).map(src).forEach(p => {
