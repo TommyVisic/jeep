@@ -33,10 +33,18 @@ content:
       - name: description
         label: Description paragraph (shown under the price)
         type: text
-      - name: features
-        label: Features (one per row)
-        type: string
+      - name: feature_sections
+        label: Feature sections (each has a heading and bullet points)
+        type: object
         list: true
+        fields:
+          - name: heading
+            label: Section heading (e.g. Drivetrain)
+            type: string
+          - name: items
+            label: Bullet points (one per row)
+            type: string
+            list: true
       - name: included
         label: Also included (one per row)
         type: string
