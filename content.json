@@ -1,6 +1,6 @@
 {
   "title": "1984 Jeep CJ7 Renegade",
-  "price": "$18,000",
+  "price": "$19,900",
   "sections": [
     {
       "heading": "Current Photos",
@@ -29,84 +29,50 @@
         "photos/mvc-034f.jpg",
         "photos/mvc-164f.jpg"
       ]
-    },
-    {
-      "heading": "2004 Jeep Grand Cherokee Laredo donor vehicle for the 4.0 L engine ",
-      "photos": [
-        "photos/2017-06-28-16-23-41-hdr.jpg",
-        "photos/2017-07-01-14-58-47-hdr.jpg",
-        "photos/2017-08-05-19-02-27-hdr.jpg",
-        "photos/2017-07-01-14-57-52-hdr.jpg",
-        "photos/2017-06-28-16-22-07-hdr.jpg"
-      ]
-    },
-    {
-      "heading": "Fun Places it can take you",
-      "photos": [
-        "photos/9-jeep-at-stamp-mill.jpg",
-        "photos/2014-03-14-12-22-42-hdr-copy.jpg",
-        "photos/2014-04-06-13-44-54-hdr.jpg",
-        "photos/2014-04-06-15-36-25-hdr-copy.jpg",
-        "photos/2014-04-16-12-19-53-hdr-copy.jpg",
-        "photos/2014-04-16-13-44-11-hdr.jpg",
-        "photos/2014-04-16-14-27-31-hdr-copy.jpg",
-        "photos/2014-04-16-14-39-38-hdr-copy.jpg",
-        "photos/2014-04-17-09-25-44-hdr-copy.jpg",
-        "photos/2014-04-17-10-06-12-hdr-copy.jpg",
-        "photos/2014-04-17-10-57-14-hdr-copy.jpg",
-        "photos/2014-04-17-11-27-22-hdr.jpg",
-        "photos/2015-03-12-16-19-20-hdr.jpg",
-        "photos/2015-03-19-13-14-59-hdr-copy.jpg",
-        "photos/20140313-165524.jpg",
-        "photos/20140406-122706.jpg",
-        "photos/20140406-141248-copy.jpg",
-        "photos/20140406-154718.jpg",
-        "photos/20250419-150537.jpg",
-        "photos/20250420-085434.jpg",
-        "photos/cj-attempt.jpg",
-        "photos/rocky-point-july-03-004.jpg",
-        "photos/rocky-point-july-03-016.jpg",
-        "photos/rocky-point-july-03-025.jpg"
-      ]
-    },
-    {
-      "heading": "Available to Buyer for Free if Wanted"
     }
   ],
-  "description": "Basic Info",
-  "features": [
-    "Resto/Salv Title",
-    "Same Owner Since 1998",
-    "4.0L engine from 2004 Jeep Grand Cherokee Laredo",
-    "Dodge NV4500 5-speed transmission with \"granny\" and overdrive",
-    "2.5\" spring lift",
-    "Detroit Locker – rear",
-    "Power-Loc – front",
-    "Warn locking hubs",
-    "AMC Model 20 rear axle trussed and plug-welded with solid axles",
-    "4.56 differential gear ratio",
-    "Differential guards",
-    "Rugged Ridge drag link and tie rod kit",
-    "8,000-lb Warn winch",
-    "Two-speed electric radiator fan",
-    "33 x 12.50 x 15 all-terrain tires",
-    "Dual diaphragm brake booster",
-    "Factory air conditioning",
-    "Class 2 frame-mounted hitch receiver",
-    "Genright 20-gallon aluminum gas tank with YJ in-tank fuel pump",
-    "Genright steel gas tank skid plate",
-    "Original CJ7 trunk",
-    "Hard top with roof rack",
-    "Two bikini tops",
-    "Hard doors fully restored ",
-    "SpeedHut solid-state gauge cluster with GPS speedometer",
-    "Dual batteries with isolator"
-  ],
-  "included": [
-    "Original owner's manual",
-    "Original CJ7 shop manual",
-    "Shop manual for the 4.0L engine donor vehicle",
-    "Additional off-road accessories"
+  "description": "",
+  "feature_sections": [
+    {
+      "heading": "Features",
+      "items": [
+        "Resto/Salv Title",
+        "Same Owner Since 1998",
+        "2004 Jeep Grand Cherokee 4.0L engine",
+        "Dodge NV4500 5-speed transmission",
+        "2.5\" spring lift",
+        "Detroit Locker – rear",
+        "Power-Loc – front",
+        "Warn locking hubs",
+        "AMC Model 20 rear axle trussed and welded with solid axles",
+        "4.56 differential gear ratio",
+        "Differential guards",
+        "Rugged Ridge drag link and tie rod kit",
+        "8,000-lb Warn winch",
+        "Two-speed electric radiator fan",
+        "33 x 12.50 x 15 all-terrain tires",
+        "Dual diaphragm brake booster",
+        "Factory air conditioning",
+        "Class 2 frame-mounted hitch",
+        "20-gallon aluminum gas tank with in-tank fuel pump",
+        "Steel gas tank skid plate",
+        "Original CJ7 trunk",
+        "Hard top with roof rack",
+        "Two bikini tops",
+        "Hard doors fully restored with storage bags",
+        "Solid-state gauge cluster with GPS speedometer",
+        "Dual batteries with isolator"
+      ]
+    },
+    {
+      "heading": "Also included",
+      "items": [
+        "Original owner's manual",
+        "Original shop manual",
+        "Shop manual for the 4.0L engine donor vehicle",
+        "Additional off-road accessories"
+      ]
+    }
   ],
   "phone": "602-619-0181",
   "footer": "Mesa, Arizona"
