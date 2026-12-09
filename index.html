@@ -74,10 +74,7 @@
 <main class="wrap">
   <section id="about">
     <p class="notes" id="description"></p>
-    <h2 id="features-head">Features</h2>
-    <ul class="bullets" id="features"></ul>
-    <h2 id="included-head">Also included</h2>
-    <ul class="bullets" id="included"></ul>
+    <div id="feature-sections"></div>
   </section>
   
   <div id="galleries"></div>
@@ -127,10 +124,19 @@
     const desc = (d.description || '').trim();
     $('description').textContent = desc;
     $('description').hidden = !desc;
-    const fill = (id, items) => {
-      const list = (items || []).map(t => String(t).trim()).filter(Boolean);
-      list.forEach(t => $(id).appendChild(el('li', { textContent: t })));
-      $(id).hidden = $(id + '-head').hidden = !list.length;
+     // Bullet sections; falls back to the older "features"/"included" lists
+    const fsecs = (d.feature_sections && d.feature_sections.length) ? d.feature_sections
+                : [{ heading: 'Features', items: d.features }, { heading: 'Also included', items: d.included }];
+    let nItems = 0;
+    fsecs.forEach(s => {
+      const items = (s.items || []).map(t => String(t).trim()).filter(Boolean);
+      if (!items.length) return;
+      nItems += items.length;
+      $('feature-sections').append(
+        el('h2', { textContent: s.heading || '' }),
+        el('ul', { className: 'bullets' }, items.map(t => el('li', { textContent: t }))));
+    });
+    $('about').hidden = !desc && !nItems;
       return list.length;
     };
     const n1 = fill('features', d.features), n2 = fill('included', d.included);
