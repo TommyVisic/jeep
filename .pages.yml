@@ -45,10 +45,6 @@ content:
             label: Bullet points (one per row)
             type: string
             list: true
-      - name: included
-        label: Also included (one per row)
-        type: string
-        list: true
       - name: phone
         label: Phone number to text
         type: string
